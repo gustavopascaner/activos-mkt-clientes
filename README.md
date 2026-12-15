@@ -4,7 +4,7 @@ Skill de Claude Code que escribe el kit de comunicación de un profesional de la
 
 ## Instalación
 
-Hace falta tener Claude Code y acceso a este repo, que es privado (aceptar la invitación de GitHub).
+Hace falta tener Claude Code y git.
 
 ```bash
 git clone https://github.com/gustavopascaner/activos-mkt-clientes.git ~/.claude/skills/activos
